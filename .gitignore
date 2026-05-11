@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Large binaries (keep out of git; store separately or via Git LFS)
+*.mp4
+*.pt
+
+# Datasets (raw and generated) should not be versioned
+dataset/
+datasets/
+
+# Ultralytics / YOLO outputs
+runs/
